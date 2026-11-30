@@ -40,6 +40,7 @@
         "timer_DPbgmM",
         "button_aV8AfD"
       ],
+      "disabled": true,
       "settings": {
         "layout": "banner",
         "full_width": true,
@@ -55,6 +56,7 @@
       "blocks": {
         "announcement_79Mt9k": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "BLACK WEEK",
             "link_text": "Der größte Rabatt des Jahres | 15% RABATT AUF ALLES | CODE: BLACKWEEK",
@@ -63,7 +65,6 @@
         },
         "announcement-1": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "✨ Gratis Blessing Armband ab 99€   & kostenloser Versand ab 79€",
             "link_text": "",
