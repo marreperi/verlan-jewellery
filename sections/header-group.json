@@ -73,9 +73,8 @@
         },
         "announcement_MP9RDj": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "Wir packen & versenden eure Bestellungen innerhalb von 24h 🎄",
+            "text": "Verlängerte Umtausch- & Rückgabefrist auf 4 Wochen 🎁",
             "link_text": "",
             "link": ""
           }
